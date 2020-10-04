@@ -1,0 +1,1 @@
+_`If there are questions or business queries related to the legal use of this mod, you can contact me via my personal email on my profile. You may not monetize RCS on a server or re-upload it in any form on Steam Workshop. No profit is earned off this mod whatsoever.`_
